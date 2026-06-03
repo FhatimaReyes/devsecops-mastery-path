@@ -1,0 +1,16 @@
+# Sistema Operativo
+Thumbs.db
+desktop.ini
+
+# IDEs y Editores
+.vscode/
+
+# Variables de entorno y Secretos
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.secret
+secrets.yaml
+
